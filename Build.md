@@ -2,8 +2,6 @@ Here is the build procedure using VSCode, the supported IDE.
 
 * Download and install VSCode
 
-* Download the boost code from http://www.boost.org/  I suggest installing it in a folder named `code/code-ext`
-
 * Clone the WINDEX GUI framework from https://github.com/JamesBremner/windex to folder `code/windex`
 
 * Clone the raven-set utility methods from https://github.com/JamesBremner/raven-set to folder `code/raven-set`
