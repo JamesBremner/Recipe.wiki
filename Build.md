@@ -12,4 +12,4 @@ Here is the build procedure using VSCode, the supported IDE.
 
 * If there are any build errors, copy and paste the entire build log into a new issue and assign the issue to me.
 
-* If the build succeeds, run `code-ext/../recipe/bin/recipe.exe`
+* If the build succeeds, run `code/recipe/bin/recipe.exe`
